@@ -27,10 +27,10 @@
     "LastUpdate": 1796987103
   },
   {
-    "Author": "Zephy",
+    "Author": "Z3phy0ne",
     "Name": "Glamourer Character Control",
     "InternalName": "GlamourCharacterSwitcher",
-    "AssemblyVersion": "1.4.2.0",
+    "AssemblyVersion": "1.4.3.0",
     "Description": "Independent folders for characters, height and physics.\nSwitch profiles with /gcc or buttons.\nOptional Penumbra redraw in Settings.",
     "Punchline": "Control Glamourer profiles in independent folders with /gcc.",
     "ApplicableVersion": "any",
@@ -43,9 +43,9 @@
     "RepoUrl": "https://github.com/Z3phy0ne/GlamourerCharacterControl",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Z3phy0ne/GlamourerCharacterControl/releases/download/1.4.2/GlamourerCharacterControl.zip",
-    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/GlamourerCharacterControl/releases/download/1.4.2/GlamourerCharacterControl.zip",
+    "DownloadLinkInstall": "https://github.com/Z3phy0ne/GlamourerCharacterControl/releases/download/1.4.3/GlamourerCharacterControl.zip",
+    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/GlamourerCharacterControl/releases/download/1.4.3/GlamourerCharacterControl.zip",
     "IconUrl": "https://raw.githubusercontent.com/Z3phy0ne/GlamourerCharacterControl/806b828e76a82ddb2a8b870772e620491f6aed68/images/icon.png",
-    "LastUpdate": 1796987362
+    "LastUpdate": 1796988521
   }
 ]
