@@ -1,0 +1,51 @@
+[
+  {
+    "Author": "UnknownX, Z3phy0ne",
+    "Name": "QoL Menu",
+    "InternalName": "QoLMenu",
+    "AssemblyVersion": "2.3.3.11",
+    "Description": "A plugin designed to provide a simple, customizable and always available interface for chat commands\nor other plugins to alleviate the need for using macros and hotbar space to achieve similar results.\n\nOpen settings with /qolmenu. Pie menus support per-ring scrolling and links to other bars.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Z3phy0ne/QoLMenu",
+    "CategoryTags": [
+      "UI",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      ""
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/QoLBar/images/icon.png",
+    "Punchline": "Customizable hotbars and linked radial menus",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Z3phy0ne/QoLMenu/releases/download/v2.3.3.11/QoLMenu.zip",
+    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/QoLMenu/releases/download/v2.3.3.11/QoLMenu.zip",
+    "LastUpdate": 1796986149
+  },
+  {
+    "Author": "Zephy",
+    "Name": "Glamourer Character Control",
+    "InternalName": "GlamourCharacterSwitcher",
+    "AssemblyVersion": "1.4.1.0",
+    "Description": "Independent folders for characters, height and physics.\nSwitch profiles with /gcc or buttons.\nOptional Penumbra redraw in Settings.",
+    "Punchline": "Control Glamourer profiles in independent folders with /gcc.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "glamour",
+      "automation"
+    ],
+    "LoadPriority": 0,
+    "RepoUrl": "https://github.com/Z3phy0ne/GlamourerCharacterControl",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Z3phy0ne/GlamourerCharacterControl/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Z3phy0ne/GlamourerCharacterControl/main/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Z3phy0ne/GlamourerCharacterControl/main/images/icon.png",
+    "LastUpdate": 1794150189
+  }
+]
