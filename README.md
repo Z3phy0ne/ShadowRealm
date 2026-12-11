@@ -1,11 +1,11 @@
-# Dalamud Plugins
+# ShadowRealm
 
 Install QoL Menu and Glamourer Character Control from one Dalamud repository.
 
 In Dalamud Settings (`/xlsettings`), open **Experimental** and add the following URL under **Custom Plugin Repositories**. Save the settings and open `/xlplugins` to install either plugin.
 
 ```text
-https://raw.githubusercontent.com/Z3phy0ne/DalamudPlugins/main/repo.json
+https://raw.githubusercontent.com/Z3phy0ne/ShadowRealm/main/repo.json
 ```
 
 - [QoL Menu](https://github.com/Z3phy0ne/QoLMenu) adds customizable hotbars and linked radial menus. Open settings with `/qolmenu`.
