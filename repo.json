@@ -3,7 +3,7 @@
     "Author": "UnknownX, Z3phy0ne",
     "Name": "QoL Menu",
     "InternalName": "QoLMenu",
-    "AssemblyVersion": "2.3.3.11",
+    "AssemblyVersion": "2.3.3.12",
     "Description": "A plugin designed to provide a simple, customizable and always available interface for chat commands\nor other plugins to alleviate the need for using macros and hotbar space to achieve similar results.\n\nOpen settings with /qolmenu. Pie menus support per-ring scrolling and links to other bars.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Z3phy0ne/QoLMenu",
@@ -19,12 +19,12 @@
     "ImageUrls": [
       ""
     ],
-    "IconUrl": "https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/QoLBar/images/icon.png",
+    "IconUrl": "https://raw.githubusercontent.com/Z3phy0ne/QoLMenu/master/images/icon.png",
     "Punchline": "Customizable hotbars and linked radial menus",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Z3phy0ne/QoLMenu/releases/download/v2.3.3.11/QoLMenu.zip",
-    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/QoLMenu/releases/download/v2.3.3.11/QoLMenu.zip",
-    "LastUpdate": 1796986149
+    "DownloadLinkInstall": "https://github.com/Z3phy0ne/QoLMenu/releases/download/v2.3.3.12/QoLMenu.zip",
+    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/QoLMenu/releases/download/v2.3.3.12/QoLMenu.zip",
+    "LastUpdate": 1796987103
   },
   {
     "Author": "Zephy",
