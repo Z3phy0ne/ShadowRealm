@@ -52,7 +52,8 @@
     "Author": "Z3phy0ne",
     "Name": "Craft & Market",
     "InternalName": "CraftMarket",
-    "AssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.0.2.0",
+    "IconUrl": "https://raw.githubusercontent.com/Z3phy0ne/CraftMarket/b6b6a44481dae1117b3913260be15dac97b19c63/images/icon.png",
     "Description": "Use /craftmarket or /gils to browse recipes, check your inventory and estimate profits using Universalis prices.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Z3phy0ne/CraftMarket",
@@ -68,8 +69,8 @@
     "LoadPriority": 0,
     "Punchline": "Find profitable recipes on your world.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.0.1/CraftMarket.zip",
-    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.0.1/CraftMarket.zip",
-    "LastUpdate": 1797152406
+    "DownloadLinkInstall": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.0.2/CraftMarket.zip",
+    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.0.2/CraftMarket.zip",
+    "LastUpdate": 1797152603
   }
 ]
