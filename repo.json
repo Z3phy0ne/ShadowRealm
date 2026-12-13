@@ -47,5 +47,29 @@
     "DownloadLinkUpdate": "https://github.com/Z3phy0ne/GlamourerCharacterControl/releases/download/1.4.3/GlamourerCharacterControl.zip",
     "IconUrl": "https://raw.githubusercontent.com/Z3phy0ne/GlamourerCharacterControl/806b828e76a82ddb2a8b870772e620491f6aed68/images/icon.png",
     "LastUpdate": 1796988521
+  },
+  {
+    "Author": "Z3phy0ne",
+    "Name": "Craft & Market",
+    "InternalName": "CraftMarket",
+    "AssemblyVersion": "1.0.1.0",
+    "Description": "Use /craftmarket or /gils to browse recipes, check your inventory and estimate profits using Universalis prices.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Z3phy0ne/CraftMarket",
+    "Tags": [
+      "crafting",
+      "market",
+      "gil"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Find profitable recipes on your world.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.0.1/CraftMarket.zip",
+    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.0.1/CraftMarket.zip",
+    "LastUpdate": 1797152406
   }
 ]
