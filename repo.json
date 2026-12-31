@@ -52,9 +52,9 @@
     "Author": "Z3phy0ne",
     "Name": "Craft & Market",
     "InternalName": "CraftMarket",
-    "AssemblyVersion": "1.3.0.0",
+    "AssemblyVersion": "3.0.0.0",
     "IconUrl": "https://raw.githubusercontent.com/Z3phy0ne/CraftMarket/b6b6a44481dae1117b3913260be15dac97b19c63/images/icon.png",
-    "Description": "Use /craftmarket or /gils to browse recipes, check your inventory and estimate profits using Universalis prices.",
+    "Description": "Open /gils or /craftmarket. Workshop suggests crafts for your time and budget, compares markets and NPCs, exports gathering and crafting lists, and tracks realized profit.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Z3phy0ne/CraftMarket",
     "Tags": [
@@ -67,10 +67,11 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Find profitable recipes on your world.",
+    "Punchline": "Plan profitable crafts, compare stacks and track your sales.",
+    "Changelog": "3.0.0 - Workshop: saved plans, Today recommendations, whole stacks, source locks, cross-world shopping, trips, Artisan export, sales journal, alerts and weekly goals. Start with a scan, then open Workshop > Today.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.3.0/CraftMarket.zip",
-    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v1.3.0/CraftMarket.zip",
-    "LastUpdate": 1798632309
+    "DownloadLinkInstall": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v3.0.0/CraftMarket.zip",
+    "DownloadLinkUpdate": "https://github.com/Z3phy0ne/CraftMarket/releases/download/v3.0.0/CraftMarket.zip",
+    "LastUpdate": 1798746907
   }
 ]
